@@ -182,3 +182,11 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+.logo,
+img[src="images/soda-rush-logo.png"] {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 15px auto;
+}

@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ryan Alarcon-Stalians">
+    <meta name="description" content="Final project plan for Soda Rush, a specialty soda delivery website.">
+    <title>Soda Rush | Site Plan</title>
+    <link rel="stylesheet" href="styles/site-plan.css">
+</head>
+<body>
+    <header>
+        <img class="logo" src="images/soda-rush-logo.png"
+             alt="Soda Rush retro neon logo">
+        <h1>Soda Rush</h1>
+        <h2>Web Application Plan</h2>
+        <p>Ryan Alarcon-Stalians</p>
+        <p>WDD 131 - Dynamic Web Fundamentals</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Purpose and Audience</h2>
+            <p>
+                The purpose of Soda Rush is to create an online soda shop
+                where customers can browse specialty drinks, customize
+                their sodas, and place simulated delivery orders.
+                The intended audience is anyone who enjoys specialty
+                sodas and wants a convenient way to order drinks from
+                home, work, or school.
+            </p>
+        </section>
+
+        <section>
+            <h2>Dynamic Elements</h2>
+            <p>
+                I plan to use JavaScript to make the website interactive
+                and allow customers to customize their orders.
+            </p>
+            <ul>
+                <li>Display drinks using an array of JavaScript objects.</li>
+                <li>Filter drinks by their soda base.</li>
+                <li>Allow customers to select drink sizes and flavors.</li>
+                <li>Add and remove drinks from a shopping cart.</li>
+                <li>Automatically calculate the total order price.</li>
+                <li>Use localStorage to save the cart between pages.</li>
+                <li>Validate customer delivery information.</li>
+                <li>Display an order confirmation after checkout.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Pseudocode</h2>
+            <ol>
+                <li>Create an array containing drink names, prices,
+                    categories, descriptions, and images.</li>
+                <li>Display each drink when the home page loads.</li>
+                <li>Listen for customer input when a category is selected.</li>
+                <li>Filter the drink array and update the displayed menu.</li>
+                <li>Allow the customer to select and customize a drink.</li>
+                <li>Calculate the price based on the selected options.</li>
+                <li>Add the customized drink to the shopping cart.</li>
+                <li>Update the cart and calculate the order total.</li>
+                <li>Save the cart using localStorage.</li>
+                <li>Load the saved cart on the checkout page.</li>
+                <li>Collect the customer's delivery information.</li>
+                <li>Check that all required information is entered.</li>
+                <li>Display an order confirmation and clear the cart.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Branding and Logo</h2>
+            <img src="images/soda-rush-logo.png"
+                 alt="Neon Soda Rush logo featuring cherries, citrus,
+                 and a soda cup">
+            <p>
+                The Soda Rush logo is inspired by retro American diners
+                and neon signs. The fruit and soda illustrations represent
+                the different flavors customers can use to customize
+                their drinks.
+            </p>
+        </section>
+
+        <section>
+            <h2>Color Scheme</h2>
+            <p>
+                The website will use a dark background with bright neon
+                colors inspired by the Soda Rush logo.
+            </p>
+
+            <div class="palette">
+                <div class="swatch midnight">
+                    Midnight Black<br>#0D0D14
+                </div>
+                <div class="swatch cyan">
+                    Electric Cyan<br>#00E5FF
+                </div>
+                <div class="swatch pink">
+                    Neon Pink<br>#FF267D
+                </div>
+                <div class="swatch lime">
+                    Lime Green<br>#A8FF35
+                </div>
+                <div class="swatch yellow">
+                    Lemon Yellow<br>#FFE14D
+                </div>
+                <div class="swatch white">
+                    Soft White<br>#F5F5F5
+                </div>
+            </div>
+
+            <p>
+                Midnight black will be used for the background, cyan
+                for headings, pink for buttons, lime green and yellow
+                for accents, and soft white for regular text.
+            </p>
+        </section>
+
+        <section>
+            <h2>Typography</h2>
+            <p>Heading Font: Arial Bold</p>
+            <p>Body Font: Arial</p>
+            <p>Logo Style: Retro cursive lettering</p>
+
+            <h3>Heading Example</h3>
+            <p>
+                Discover specialty sodas and create your own
+                combination of refreshing flavors.
+            </p>
+        </section>
+
+        <section>
+            <h2>Site Structure</h2>
+            <ul>
+                <li>Home and Menu - index.html</li>
+                <li>Delivery and Checkout - checkout.html</li>
+            </ul>
+            <p>
+                Customers will browse and customize drinks on the home
+                page before continuing to the checkout page to review
+                their order and enter delivery information.
+            </p>
+        </section>
+
+        <section>
+            <h2>Website Content</h2>
+
+            <h3>Home Page</h3>
+            <h4>Your Favorite Fizz, Delivered.</h4>
+            <p>
+                Welcome to Soda Rush! Discover specialty sodas,
+                customize your favorite flavors, and enjoy a
+                refreshing drink delivered right to your door.
+            </p>
+
+            <h3>Sample Drink Menu</h3>
+
+            <article>
+                <h4>Cherry Rush - $4.50</h4>
+                <p>Dr Pepper with cherry, vanilla, and sweet cream.</p>
+            </article>
+
+            <article>
+                <h4>Electric Lime - $4.25</h4>
+                <p>Sprite with fresh lime and coconut syrup.</p>
+            </article>
+
+            <article>
+                <h4>Sunset Splash - $4.75</h4>
+                <p>Mountain Dew with mango and strawberry syrup.</p>
+            </article>
+
+            <article>
+                <h4>Midnight Fizz - $4.50</h4>
+                <p>Coca-Cola with vanilla and coconut cream.</p>
+            </article>
+
+            <h3>Delivery and Checkout Page</h3>
+            <p>
+                Almost time for your Soda Rush! Review your drinks,
+                customize your order, and enter your delivery details.
+            </p>
+            <ul>
+                <li>Order summary</li>
+                <li>Drink quantities and prices</li>
+                <li>Customer name</li>
+                <li>Phone number</li>
+                <li>Delivery address</li>
+                <li>Delivery instructions</li>
+                <li>Order total</li>
+                <li>Place Order button</li>
+            </ul>
+
+            <h3>Order Confirmation</h3>
+            <p>
+                Thank you for ordering from Soda Rush!
+                Your simulated delivery order has been placed.
+            </p>
+            <p>
+                This website is a student project and does not
+                process real payments or delivery orders.
+            </p>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+
+            <h3>Home Page - Desktop</h3>
+            <img src="images/desktop-wireframe.png"
+                 alt="Desktop wireframe for the Soda Rush home page">
+
+            <h3>Home Page - Mobile</h3>
+            <img src="images/mobile-wireframe.png"
+                 alt="Mobile wireframe for the Soda Rush home page">
+
+            <h3>Child Page - Delivery and Checkout</h3>
+            <img src="images/checkout-wireframe.png"
+                 alt="Wireframe for the Soda Rush checkout page">
+        </section>
+    </main>
+
+    <footer>
+        <p>Soda Rush | WDD 131 Final Project</p>
+        <p>Ryan Alarcon-Stalians</p>
+    </footer>
+</body>
+</html>

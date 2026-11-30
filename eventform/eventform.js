@@ -9,76 +9,107 @@ const ticket = document.querySelector("#ticket");
 const ticketInfo = document.querySelector("#ticketInfo");
 const eventDate = document.querySelector("#eventDate");
 
-// Show the correct input based on registration type
+// Set the earliest available event date to tomorrow
+function setMinimumDate() {
+    const tomorrow = new Date();
+    tomorrow.setDate(tomorrow.getDate() + 1);
+
+    const year = tomorrow.getFullYear();
+    const month = String(tomorrow.getMonth() + 1).padStart(2, "0");
+    const day = String(tomorrow.getDate()).padStart(2, "0");
+
+    eventDate.min = `${year}-${month}-${day}`;
+}
+
+setMinimumDate();
+
+// Change the input depending on the selected type
 type.addEventListener("change", function () {
     code.value = "";
     errors.textContent = "";
     ticket.hidden = true;
 
+    code.removeAttribute("pattern");
+    code.removeAttribute("minlength");
+    code.removeAttribute("maxlength");
+
     if (type.value === "student") {
         codeContainer.hidden = false;
         codeLabel.textContent = "Student I#";
-        code.placeholder = "Enter your 9-digit student I#";
+        code.placeholder = "Enter 9-digit student I#";
         code.inputMode = "numeric";
         code.required = true;
+
+        code.setAttribute("pattern", "[0-9]{9}");
+        code.setAttribute("minlength", "9");
+        code.setAttribute("maxlength", "9");
+
     } else if (type.value === "guest") {
         codeContainer.hidden = false;
         codeLabel.textContent = "Access Code";
-        code.placeholder = "Enter event access code";
+        code.placeholder = "Enter access code";
         code.inputMode = "text";
         code.required = true;
+
+        code.setAttribute("pattern", "EVENT131");
+        code.setAttribute("minlength", "8");
+        code.setAttribute("maxlength", "8");
+
     } else {
         codeContainer.hidden = true;
         code.required = false;
     }
 });
 
-// Validate the form when submitted
+// Validate the form
 form.addEventListener("submit", function (event) {
     event.preventDefault();
 
     errors.textContent = "";
     ticket.hidden = true;
 
+    setMinimumDate();
+
     const messages = [];
-    const name = document.querySelector("#name").value.trim();
+
+    const firstName = document.querySelector("#firstName").value.trim();
+    const lastName = document.querySelector("#lastName").value.trim();
     const email = document.querySelector("#email");
     const selectedDate = eventDate.value;
 
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-
-    const chosenDate = new Date(selectedDate + "T00:00:00");
-
-    if (name === "") {
-        messages.push("Please enter your full name.");
+    if (firstName === "") {
+        messages.push("Please enter your first name.");
     }
 
-    if (email.value.trim() === "" || !email.validity.valid) {
+    if (lastName === "") {
+        messages.push("Please enter your last name.");
+    }
+
+    if (!email.value.trim() || !email.validity.valid) {
         messages.push("Please enter a valid email address.");
     }
 
-    if (!selectedDate || chosenDate <= today) {
+    if (!selectedDate || selectedDate < eventDate.min) {
         messages.push("Please select a date later than today.");
     }
 
     if (type.value === "") {
-        messages.push("Please select Student or Guest.");
+        messages.push("Please choose Student or Guest.");
     }
 
     if (type.value === "student") {
-        if (!/^\d{9}$/.test(code.value.trim())) {
+        if (!/^\d{9}$/.test(code.value)) {
             messages.push("Student I# must contain exactly 9 digits.");
         }
     }
 
     if (type.value === "guest") {
-        if (code.value.trim() !== "EVENT131") {
+        if (code.value !== "EVENT131") {
             messages.push("Invalid access code.");
         }
     }
 
-    // Display validation errors
+    // Display errors below the form
     if (messages.length > 0) {
         messages.forEach(function (message) {
             const paragraph = document.createElement("p");
@@ -89,11 +120,13 @@ form.addEventListener("submit", function (event) {
         return;
     }
 
-    // Display ticket information
+    // Create the event ticket
+    const chosenDate = new Date(selectedDate + "T00:00:00");
+
     ticketInfo.textContent = "";
 
     const details = [
-        "Name: " + name,
+        "Name: " + firstName + " " + lastName,
         "Email: " + email.value,
         "Event Date: " + chosenDate.toLocaleDateString(),
         "Ticket Type: " + (type.value === "student" ? "Student" : "Guest"),

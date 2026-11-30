@@ -4,89 +4,118 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b8cbd6;
+    color: black;
     margin: 0;
-    padding: 30px 15px;
-    color: #222;
+    padding: 34px 30px;
+    min-height: 100vh;
 }
 
 main {
-    max-width: 500px;
+    background-color: white;
+    max-width: 650px;
     margin: 0 auto;
+    padding: 30px 20px;
+    border-radius: 12px;
 }
 
 h1 {
-    text-align: center;
-    font-size: 28px;
-    margin-bottom: 25px;
+    font-size: 30px;
+    margin: 8px 0 20px;
 }
 
 form {
-    background-color: white;
-    padding: 25px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.full {
+    grid-column: 1 / -1;
 }
 
 label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 8px;
+    font-size: 15px;
+    margin-bottom: 4px;
 }
 
 input,
 select {
     width: 100%;
-    padding: 12px;
-    margin-bottom: 20px;
-    border: 1px solid #aaa;
-    border-radius: 4px;
-    font-size: 16px;
+    height: 39px;
+    padding: 8px 10px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: white;
+    border: 1px solid #999;
+    border-radius: 2px;
 }
 
 input:focus,
 select:focus {
-    outline: 2px solid #006eb6;
-    border-color: #006eb6;
+    outline: 2px solid #7895a7;
+    outline-offset: 1px;
 }
 
 button {
-    width: 100%;
-    padding: 12px;
-    background-color: #006eb6;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    font-size: 16px;
-    font-weight: bold;
+    background-color: #b8cbd6;
+    border: 2px solid #333;
+    color: black;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 9px;
+    margin-top: 10px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #004d80;
+    background-color: #9fb7c6;
 }
 
 #errors {
     color: #b00020;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+#errors:not(:empty) {
     margin-top: 20px;
-    line-height: 1.6;
 }
 
 #ticket {
-    background-color: #e8f5e9;
-    border: 1px solid #388e3c;
-    border-radius: 8px;
+    background-color: #eaf2f6;
+    border: 1px solid #7895a7;
+    border-radius: 6px;
     padding: 20px;
-    margin-top: 25px;
+    margin-top: 20px;
 }
 
 #ticket h2 {
-    color: #256029;
     margin-top: 0;
+    font-size: 22px;
 }
 
 [hidden] {
     display: none !important;
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 15px;
+    }
+
+    main {
+        padding: 20px 15px;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
 }

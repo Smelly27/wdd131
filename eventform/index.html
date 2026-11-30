@@ -6,46 +6,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Ryan Alarcon-Stalians">
     <meta name="description" content="Event ticket registration form">
-    <title>Event Ticket Form</title>
+    <title>Event Ticket</title>
     <link rel="icon" href="../ponder/images/favicon.ico">
     <link rel="stylesheet" href="eventform.css">
     <script src="eventform.js" defer></script>
 </head>
 <body>
     <main>
-        <h1>Event Ticket Form</h1>
+        <h1>Event Ticket</h1>
 
         <form id="eventForm" novalidate>
 
-            <label for="name">Full Name</label>
-            <input type="text" id="name" name="name" required>
+            <div class="field">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
+            <div class="field">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
 
-            <label for="eventDate">Event Date</label>
-            <input type="date" id="eventDate" name="eventDate" required>
+            <div class="field full">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
 
-            <label for="type">Type</label>
-            <select id="type" name="type" required>
-                <option value="">Select Type</option>
-                <option value="student">Student</option>
-                <option value="guest">Guest</option>
-            </select>
+            <div class="field">
+                <label for="type">Type</label>
+                <select id="type" name="type" required>
+                    <option value="">Choose one</option>
+                    <option value="student">Student</option>
+                    <option value="guest">Guest</option>
+                </select>
+            </div>
 
-            <div id="codeContainer" hidden>
+            <div class="field">
+                <label for="eventDate">Event Date</label>
+                <input type="date" id="eventDate" name="eventDate" required>
+            </div>
+
+            <div class="field full" id="codeContainer" hidden>
                 <label for="code" id="codeLabel">Code</label>
                 <input type="text" id="code" name="code">
             </div>
 
-            <button type="submit">Get Ticket</button>
+            <button class="full" type="submit">Create Ticket</button>
 
         </form>
 
         <div id="errors" role="alert"></div>
 
         <section id="ticket" aria-live="polite" hidden>
-            <h2>Ticket Confirmation</h2>
+            <h2>Event Ticket Confirmation</h2>
             <div id="ticketInfo"></div>
         </section>
     </main>

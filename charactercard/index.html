@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ryan Alarcon-Stalians">
+    <meta name="description" content="An interactive fantasy character card featuring Snortleblat, the Swamp Beast Diplomat.">
+
+    <title>Character Card</title>
+
+    <!-- Social Media Meta Tags -->
+    <meta property="og:title" content="Snortleblat - Character Card">
+    <meta property="og:description" content="Meet Snortleblat, the Swamp Beast Diplomat. Attack or level up this interactive fantasy character.">
+    <meta property="og:image" content="https://smelly27.github.io/wdd131/charactercard/snortleblat.webp">
+    <meta property="og:url" content="https://smelly27.github.io/wdd131/charactercard/">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Snortleblat - Character Card">
+    <meta name="twitter:description" content="An interactive fantasy character card.">
+    <meta name="twitter:image" content="https://smelly27.github.io/wdd131/charactercard/snortleblat.webp">
+
+    <link rel="icon" href="../ponder/images/favicon.ico">
+    <link rel="stylesheet" href="character.css">
+    <script src="character.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <article class="card">
+
+            <img
+                id="characterImage"
+                class="character-image"
+                src="snortleblat.webp"
+                alt="Snortleblat, a fantasy swamp beast standing in a misty forest"
+            >
+
+            <h1 id="characterName" class="name">Snortleblat</h1>
+
+            <div class="stats" aria-live="polite">
+                <p><strong>Class:</strong> <span id="characterClass">Swamp Beast Diplomat</span></p>
+                <p><strong>Level:</strong> <span id="characterLevel">5</span></p>
+                <p><strong>Health:</strong> <span id="characterHealth">100</span></p>
+            </div>
+
+            <div class="buttons">
+                <button id="attacked" type="button">Attacked</button>
+                <button id="levelUp" type="button">Level Up</button>
+            </div>
+
+        </article>
+    </main>
+</body>
+</html>

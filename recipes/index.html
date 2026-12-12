@@ -32,6 +32,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="recipes.css">
+    <script defer src="recipes.js"></script>
 </head>
 
 <body>
@@ -54,35 +55,9 @@
 
         <hr>
 
-        <!-- Recipe Card -->
-        <article class="recipe">
-
-            <img class="recipe-image" src="images/apple-crisp.jpg" alt="Homemade apple crisp">
-
-            <div class="recipe-content">
-
-                <span class="tag">dessert</span>
-
-                <h2>Apple Crisp</h2>
-
-                <!-- Star Rating -->
-                <span class="rating" role="img" aria-label="Rating: 4 out of 5 stars">
-                    <span aria-hidden="true" class="icon-star">⭐</span>
-                    <span aria-hidden="true" class="icon-star">⭐</span>
-                    <span aria-hidden="true" class="icon-star">⭐</span>
-                    <span aria-hidden="true" class="icon-star">⭐</span>
-                    <span aria-hidden="true" class="icon-star-empty">☆</span>
-                </span>
-
-                <!-- Recipe Description -->
-                <p class="recipe-description">
-                    This apple crisp recipe is a simple and delicious
-                    dessert made with tender apples and a crunchy topping.
-                </p>
-
-            </div>
-
-        </article>
+        <!-- Recipe cards are filled by recipes.js -->
+        <div id="recipes" aria-live="polite"></div>
+        <noscript><p>Enable JavaScript to browse and search recipes.</p></noscript>
 
     </main>
 

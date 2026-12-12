@@ -158,3 +158,20 @@ footer a {
         justify-content: space-between;
     }
 }
+
+/* Keep the same card layout and add spacing between search results. */
+#recipes {
+    display: grid;
+    gap: 15px;
+}
+
+.recipe-content {
+    min-width: 0;
+}
+
+.icon-star-half {
+    color: #be8a13;
+    background: linear-gradient(90deg, #be8a13 50%, #777 50%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

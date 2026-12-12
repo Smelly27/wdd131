@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore 20 regional sodas inspired by an American road trip at Fizz Atlas in Lincoln, California.">
+    <title>Fizz Atlas</title>
+    <link rel="icon" type="image/png" href="images/fizz-atlas-cup.png?v=2">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>
+            <img class="cup-icon" src="images/fizz-atlas-cup.png" alt="">
+            Fizz Atlas
+        </h1>
+        <p>A Soda Trip | Lincoln, California</p>
+        <a href="checkout.html">Checkout</a>
+    </header>
+
+    <main>
+        <h2>Road Trip Menu</h2>
+        <p>20 drinks. 20 states. One refreshing road trip.</p>
+        <p>From our hometown of Lincoln, California, explore the flavors of America one soda at a time.</p>
+
+        <label for="region-filter">Explore by Region:</label>
+        <select id="region-filter">
+            <option value="all">All Regions</option>
+            <option value="mountain-west">Mountain West</option>
+            <option value="south">South</option>
+            <option value="pacific">Pacific</option>
+            <option value="midwest">Midwest</option>
+            <option value="northeast">Northeast</option>
+            <option value="southwest">Southwest</option>
+        </select>
+
+        <div class="drink-grid">
+
+            <article data-region="mountain-west">
+                <h3>Geyser Berry</h3>
+                <p>Wyoming | Mountain West</p>
+                <img src="images/geyser-berry.jpg" alt="Huckleberry flavored Geyser Berry soda">
+                <p class="signature">Signature Stop</p>
+                <p>Huckleberry, lemon-lime soda and fresh lime.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="south">
+                <h3>Orchard Fizz</h3>
+                <p>Georgia | South</p>
+                <img src="images/orchard-fizz.jpg" alt="Peach flavored Orchard Fizz soda">
+                <p class="signature">Signature Stop</p>
+                <p>Sweet peach, ginger ale and lemon.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="pacific">
+                <h3>Golden Coast Cream</h3>
+                <p>California | Pacific</p>
+                <img src="images/golden-coast-cream.jpg" alt="Orange and vanilla Golden Coast Cream soda">
+                <p class="signature">Signature Stop</p>
+                <p>Orange soda with smooth vanilla cream.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="midwest">
+                <h3>Cherry Coast Cola</h3>
+                <p>Michigan | Midwest</p>
+                <img src="images/cherry-coast-cola.jpg" alt="Cherry flavored cola" loading="lazy">
+                <p>Cola with tart cherry, vanilla and lime.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="midwest">
+                <h3>Northwoods Blackberry</h3>
+                <p>Minnesota | Midwest</p>
+                <img src="images/northwoods-blackberry.jpg" alt="Blackberry sparkling soda" loading="lazy">
+                <p>Blackberry, lemon and sparkling water.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="northeast">
+                <h3>Maple Mile</h3>
+                <p>Vermont | Northeast</p>
+                <img src="images/maple-mile.jpg" alt="Maple flavored root beer" loading="lazy">
+                <p>Root beer with maple syrup and cream.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="northeast">
+                <h3>Cape Cranberry Spark</h3>
+                <p>Massachusetts | Northeast</p>
+                <img src="images/cape-cranberry-spark.jpg" alt="Cranberry and orange sparkling soda" loading="lazy">
+                <p>Cranberry, orange and lemon-lime soda.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="southwest">
+                <h3>Sonoran Sunset</h3>
+                <p>Arizona | Southwest</p>
+                <img src="images/sonoran-sunset.jpg" alt="Prickly pear flavored Sonoran Sunset soda" loading="lazy">
+                <p>Prickly pear, lime and sparkling water.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="southwest">
+                <h3>Desert Heat Fizz</h3>
+                <p>New Mexico | Southwest</p>
+                <img src="images/desert-heat-fizz.jpg" alt="Pineapple and chile flavored soda" loading="lazy">
+                <p>Pineapple, lime and a hint of mild chile.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="pacific">
+                <h3>Rainier Raspberry</h3>
+                <p>Washington | Pacific</p>
+                <img src="images/rainier-raspberry.jpg" alt="Raspberry flavored soda" loading="lazy">
+                <p>Raspberry, vanilla and lemon-lime soda.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="mountain-west">
+                <h3>Alpine Apple Fizz</h3>
+                <p>Colorado | Mountain West</p>
+                <img src="images/alpine-apple-fizz.jpg" alt="Green apple flavored soda" loading="lazy">
+                <p>Green apple, ginger ale and cinnamon.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="south">
+                <h3>Bayou Vanilla Cola</h3>
+                <p>Louisiana | South</p>
+                <img src="images/bayou-vanilla-cola.jpg" alt="Vanilla cola with pecan cream" loading="lazy">
+                <p>Vanilla cola with toasted pecan cream.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="pacific">
+                <h3>Marionberry Mile</h3>
+                <p>Oregon | Pacific</p>
+                <img src="images/marionberry-mile.jpg" alt="Marionberry sparkling soda" loading="lazy">
+                <p>Marionberry, lime and sparkling water.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="pacific">
+                <h3>Island Guava Pop</h3>
+                <p>Hawaii | Pacific</p>
+                <img src="images/island-guava-pop.jpg" alt="Tropical guava and passion fruit soda" loading="lazy">
+                <p>Pink guava, passion fruit and lemon-lime soda.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="mountain-west">
+                <h3>Salt Lake Lime</h3>
+                <p>Utah | Mountain West</p>
+                <img src="images/salt-lake-lime.jpg" alt="Cola flavored with lime" loading="lazy">
+                <p>Cola, fresh lime and a pinch of sea salt.</p>
+                <p>$4.25</p>
+            </article>
+
+            <article data-region="southwest">
+                <h3>Hill Country Spice</h3>
+                <p>Texas | Southwest</p>
+                <img src="images/hill-country-spice.jpg" alt="Spiced cola with orange" loading="lazy">
+                <p>Spiced cola, cinnamon and orange.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="south">
+                <h3>Key Lime Pie Fizz</h3>
+                <p>Florida | South</p>
+                <img src="images/key-lime-pie-fizz.jpg" alt="Creamy key lime flavored soda" loading="lazy">
+                <p>Key lime and sweet vanilla cream.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="south">
+                <h3>Muscadine Mist</h3>
+                <p>North Carolina | South</p>
+                <img src="images/muscadine-mist.jpg" alt="Muscadine grape sparkling soda" loading="lazy">
+                <p>Muscadine grape, lemon and seltzer.</p>
+                <p>$4.50</p>
+            </article>
+
+            <article data-region="midwest">
+                <h3>Custard Stand Cream</h3>
+                <p>Wisconsin | Midwest</p>
+                <img src="images/custard-stand-cream.jpg" alt="Vanilla cream soda" loading="lazy">
+                <p>Vanilla cream soda with a hint of nutmeg.</p>
+                <p>$4.75</p>
+            </article>
+
+            <article data-region="northeast">
+                <h3>Brooklyn Chocolate Fizz</h3>
+                <p>New York | Northeast</p>
+                <img src="images/brooklyn-chocolate-fizz.jpg" alt="Chocolate soda with a foamy top" loading="lazy">
+                <p>Chocolate syrup, milk and seltzer with a foamy top.</p>
+                <p>$4.75</p>
+            </article>
+
+        </div>
+
+        <p><a href="checkout.html">Ready to order? Head to Checkout!</a></p>
+    </main>
+
+    <footer>
+        <p>Fizz Atlas | Lincoln, California 95648</p>
+        <p>Life tastes better on the road.</p>
+        <p>Fictional soda shop | WDD131 Student Project</p>
+    </footer>
+</body>
+</html>

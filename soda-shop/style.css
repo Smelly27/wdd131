@@ -1,0 +1,208 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FFF4D9;
+    color: #163D48;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+/* Top of the page */
+
+header {
+    background-color: #075660;
+    color: white;
+    padding: 1.5rem;
+    border-bottom: 8px solid #FFD447;
+}
+
+header h1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 2.5rem;
+    font-style: italic;
+    margin: 0;
+}
+
+header p {
+    color: #FFD447;
+    font-weight: bold;
+    margin: 0.5rem 0;
+}
+
+.cup-icon {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+a {
+    color: #075660;
+    font-weight: bold;
+}
+
+header a {
+    color: white;
+}
+
+/* Main page layout */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #163D48;
+}
+
+/* Soda menu */
+
+.drink-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+article {
+    background-color: white;
+    border: 1px solid #D8C8A8;
+    border-top: 5px solid #075660;
+    border-radius: 6px;
+    padding: 1rem;
+}
+
+article[hidden] {
+    display: none;
+}
+
+article img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+article p:last-child {
+    color: #B43D27;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+article .signature {
+    color: #B43D27;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Buttons and inputs */
+
+input, select, button {
+    font: inherit;
+    padding: 0.75rem;
+    border-radius: 5px;
+}
+
+input, select {
+    background-color: white;
+    color: #163D48;
+    border: 1px solid #075660;
+}
+
+button {
+    background-color: #FFD447;
+    color: #163D48;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #FFC12E;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+:focus-visible {
+    outline: 3px solid #B43D27;
+    outline-offset: 3px;
+}
+
+/* Order page */
+
+.checkout-layout {
+    display: grid;
+    gap: 2rem;
+    align-items: start;
+}
+
+.drink-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem;
+    border-bottom: 1px solid #D8C8A8;
+}
+
+.drink-option input {
+    width: 75px;
+}
+
+.order-summary {
+    background-color: white;
+    border: 2px solid #075660;
+    border-radius: 6px;
+    padding: 1.5rem;
+}
+
+.order-summary button {
+    width: 100%;
+}
+
+#total, #order-status {
+    color: #B43D27;
+    font-weight: bold;
+}
+
+/* Bottom of the page */
+
+footer {
+    background-color: #163D48;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 5px solid #FFD447;
+}
+
+footer p {
+    margin: 0.5rem;
+}
+
+/* Layout for bigger screens */
+
+@media (min-width: 768px) {
+    .checkout-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .order-summary {
+        position: sticky;
+        top: 1rem;
+    }
+}

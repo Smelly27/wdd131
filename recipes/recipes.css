@@ -1,0 +1,160 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #333;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h1, h2 {
+    font-family: "Amatic SC", cursive;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header img {
+    width: 80px;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin: 0;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    width: 100%;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #333;
+    border-radius: 5px 0 0 5px;
+}
+
+.search-bar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid #333;
+    border-left: none;
+    border-radius: 0 5px 5px 0;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.search-bar button img {
+    width: 25px;
+}
+
+hr {
+    margin: 20px 0;
+}
+
+/* Recipe Card */
+.recipe {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+.recipe-image {
+    width: 100%;
+    object-fit: cover;
+}
+
+.recipe-content {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid #333;
+    padding: 5px 10px;
+}
+
+.recipe h2 {
+    color: #176b9c;
+    font-size: 2rem;
+    margin: 10px 0 5px;
+}
+
+/* Star Rating */
+.rating {
+    font-size: 1.2rem;
+}
+
+/* Recipe Description */
+.recipe-description {
+    display: none;
+    line-height: 1.5;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #176b9c;
+    font-size: 0.8rem;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+}
+
+.social img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Desktop Layout */
+@media screen and (min-width: 600px) {
+    .recipe {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+
+    .recipe-image {
+        width: 45%;
+    }
+
+    .recipe-description {
+        display: block;
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}

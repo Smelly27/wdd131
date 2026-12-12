@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover delicious recipes for every occasion.">
+    <meta name="author" content="Ryan Alarcon-Stalians">
+
+    <title>RecipeBook</title>
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="RecipeBook">
+    <meta property="og:description" content="Discover delicious homemade recipes.">
+    <meta property="og:url" content="https://smelly27.github.io/wdd131/recipes/">
+    <meta property="og:image" content="https://smelly27.github.io/wdd131/recipes/images/social-preview-image.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RecipeBook">
+    <meta name="twitter:description" content="Discover delicious homemade recipes.">
+    <meta name="twitter:image" content="https://smelly27.github.io/wdd131/recipes/images/social-preview-image.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="recipes.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <img src="images/recipe-book.png" alt="Recipe book logo">
+        <h1>RecipeBook</h1>
+    </header>
+
+    <main>
+
+        <!-- Search Bar -->
+        <form class="search-bar" role="search">
+            <input type="search" placeholder="Find a recipe" aria-label="Find a recipe">
+            <button type="submit" aria-label="Search recipes">
+                <img src="images/search.svg" alt="">
+            </button>
+        </form>
+
+        <hr>
+
+        <!-- Recipe Card -->
+        <article class="recipe">
+
+            <img class="recipe-image" src="images/apple-crisp.jpg" alt="Homemade apple crisp">
+
+            <div class="recipe-content">
+
+                <span class="tag">dessert</span>
+
+                <h2>Apple Crisp</h2>
+
+                <!-- Star Rating -->
+                <span class="rating" role="img" aria-label="Rating: 4 out of 5 stars">
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star">⭐</span>
+                    <span aria-hidden="true" class="icon-star-empty">☆</span>
+                </span>
+
+                <!-- Recipe Description -->
+                <p class="recipe-description">
+                    This apple crisp recipe is a simple and delicious
+                    dessert made with tender apples and a crunchy topping.
+                </p>
+
+            </div>
+
+        </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <a href="https://www.flaticon.com/free-icons/recipe" title="recipe icons">
+            Recipe icons created by Freepik - Flaticon
+        </a>
+
+        <!-- Social Media Icons -->
+        <div class="social">
+
+            <!-- Social media icons provided under CC from https://www.iconfinder.com/AlfredoCreates -->
+
+            <a href="#">
+                <img src="images/instagram_icon.svg" alt="Instagram">
+            </a>
+
+            <a href="#">
+                <img src="images/youtube_icon.svg" alt="YouTube">
+            </a>
+
+            <a href="#">
+                <img src="images/pinterest_icon.svg" alt="Pinterest">
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

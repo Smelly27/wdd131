@@ -309,6 +309,12 @@ function makeRating(rating) {
     return stars;
 }
 
+function makeTags(tags) {
+    const list = makeElement("div", "recipe-tags");
+    tags.forEach((tag) => list.append(makeElement("span", "tag", tag)));
+    return list;
+}
+
 function makeRecipeCard(recipe) {
     const card = makeElement("article", "recipe");
     const image = makeElement("img", "recipe-image");
@@ -316,8 +322,7 @@ function makeRecipeCard(recipe) {
     image.alt = recipe.name;
 
     const content = makeElement("div", "recipe-content");
-    const tags = makeElement("div", "recipe-tags");
-    recipe.tags.forEach((tag) => tags.append(makeElement("span", "tag", tag)));
+    const tags = makeTags(recipe.tags);
     content.append(
         tags,
         makeElement("h2", "", recipe.name),
@@ -348,10 +353,14 @@ function findRecipes(query) {
         .sort((a, b) => a.name.localeCompare(b.name));
 }
 
-form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    renderRecipes(findRecipes(searchInput.value));
-});
+function init() {
+    form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        renderRecipes(findRecipes(searchInput.value));
+    });
 
-const randomIndex = Math.floor(Math.random() * recipes.length);
-renderRecipes([recipes[randomIndex]]);
+    const randomIndex = Math.floor(Math.random() * recipes.length);
+    renderRecipes([recipes[randomIndex]]);
+}
+
+init();
